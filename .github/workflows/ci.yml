@@ -47,8 +47,7 @@ jobs:
           ref: develop
           path: cedar-artifact-library
 
-      # The artifact library reads its FHIR exchange fixtures from this sibling.
-      # Without them, four tests skip and the coverage check fails.
+      # The artifact library reads the shared artifact corpus from this sibling.
       - name: Check out the shared corpus
         uses: actions/checkout@v7
         with:
